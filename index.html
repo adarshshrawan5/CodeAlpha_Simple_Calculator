@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="heading-div">
+
+            <h1 class="heading">
+                Simple Calculator
+            </h1>
+
+            <div class="calculator">
+
+            <input type="text" id="display" readonly>
+            <div class="buttons">
+
+            <button class="symblus-btn" onclick="clearDisplay()">AC</button>
+            <button class="symblus-btn" onclick="deleteLast()">DEL</button>
+            <button class="symblus-btn" onclick="append('%')">%</button>
+            <button class="symblus-btn" onclick="append('/')">/</button>
+            <button class="num-btn" onclick="append('7')">7</button>
+            <button class="num-btn" onclick="append('8')">8</button>
+            <button class="num-btn" onclick="append('9')">9</button>
+            <button class="symblus-btn" onclick="append('*')">x</button>
+            <button class="num-btn" onclick="append('4')">4</button>
+            <button class="num-btn" onclick="append('5')">5</button>
+            <button class="num-btn" onclick="append('6')">6</button>
+            <button class="symblus-btn" onclick="append('-')">-</button>
+            <button class="num-btn" onclick="append('1')">1</button>
+            <button class="num-btn" onclick="append('2')">2</button>
+            <button class="num-btn" onclick="append('3')">3</button>
+            <button class="symblus-btn" onclick="append('+')">+</button>
+            <button class="zero num-btn" onclick="append('0')">0</button>
+            <button class="symblus-btn" onclick="append('.')">.</button>
+            <button class="symblus-btn" onclick="calculate()">=</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
